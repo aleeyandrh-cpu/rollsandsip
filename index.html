@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROLLS &amp; SIP. — Hot &amp; Cold | UiTM Lendu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BEKAS SAIZ TELEFON (430px) -->
+  <div class="mobile-container">
+
+    <!-- TOP HEADER -->
+    <header class="top-header">
+      <a href="#top" class="brand-logo">
+        ROLLS &amp; SIP<span class="dot">.</span>
+      </a>
+
+      <div class="header-actions">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#cod" class="nav-link">COD</a>
+        <button type="button" onclick="openDirectWhatsApp()" class="btn-wa-header">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="top" class="hero-section">
+      <div class="hero-meta">
+        <span class="badge-tag">Hot &amp; Cold</span>
+        <span>•</span>
+        <span>UiTM Lendu • Penghantaran Kolej</span>
+      </div>
+
+      <h1 class="hero-title">
+        Samyang Rolls <span class="italic-red">&amp;</span> Cold Longchan
+      </h1>
+
+      <p class="hero-desc">
+        3 ketul Samyang Rolls berperisa pilihan dengan sos cheese, digandingkan bersama air botol kaca retro Longchan Sejuk.
+      </p>
+
+      <!-- GAMBAR HERO (TUKAR SRC DI BAWAH) -->
+      <div class="hero-visual-box">
+        <span class="caption-top-left">1 Set = 1 Perisa Pilihan</span>
+        <span class="caption-top-right">5 Perisa Klasik</span>
+        <img src="img/main.jpg" alt="Samyang Rolls dan Cold Longchan" class="hero-photo" />
+      </div>
+
+      <!-- Bar Panduan Tempahan WhatsApp -->
+      <div class="wa-callout-bar">
+        <div>
+          <p class="wa-callout-title">Semua Tempahan Melalui WhatsApp</p>
+          <p class="wa-callout-sub">Pilih menu di bawah atau terus mesej kami</p>
+        </div>
+        <button type="button" onclick="openDirectWhatsApp()" class="btn-wa-small">
+          Chat Sekarang
+        </button>
+      </div>
+    </section>
+
+    <!-- MENU UTAMA — PILIHAN PENUH -->
+    <section id="menu" class="menu-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Menu Utama</span>
+          <h2 class="section-title">Pilihan Penuh</h2>
+        </div>
+        <span class="section-note">1 set = 1 perisa</span>
+      </div>
+
+      <div class="menu-stack">
+
+        <!-- KAD 1: SET COMBO (RM 8.00) -->
+        <article class="card-combo">
+          <div class="card-top-row">
+            <span class="badge-white">Paling Laris</span>
+            <span class="price-tag-white">RM 8.00</span>
+          </div>
+
+          <!-- GAMBAR SET COMBO (TUKAR SRC DI BAWAH) -->
+          <div class="pic-box-combo">
+            <img src="img\combo.jpg" alt="Set Combo Samyang Rolls dan Air Longchan" class="menu-photo" />
+          </div>
+
+          <h3 class="card-title-white">Set Combo!</h3>
+          <p class="card-desc-white">
+            <strong>1 Botol Air Longchan + 3 Ketul Samyang Rolls</strong> + Sos Pencicah. Pilih 1 perisa Samyang &amp; 1 perisa air.
+          </p>
+
+          <div class="btn-grid-3">
+            <button type="button" onclick="addItem('Set Combo (Original)', 8.00)" class="btn-combo-flavour">
+              + Original
+            </button>
+            <button type="button" onclick="addItem('Set Combo (Carbonara)', 8.00)" class="btn-combo-flavour">
+              + Carbonara
+            </button>
+            <button type="button" onclick="addItem('Set Combo (Cheese)', 8.00)" class="btn-combo-flavour">
+              + Quattro Cheese
+            </button>
+          </div>
+        </article>
+
+        <!-- KAD 2: SAMYANG ROLLS (RM 5.50) -->
+        <article class="card-light">
+          <div class="card-top-row">
+            <span class="badge-cream">3 Ketul / Set</span>
+            <span class="price-tag-dark">RM 5.50</span>
+          </div>
+
+          <!-- GAMBAR SAMYANG ROLLS (TUKAR SRC DI BAWAH) -->
+          <div class="pic-box-light">
+            <img src="img/samyang.jpg" alt="Samyang Rolls 3 Ketul" class="menu-photo" />
+          </div>
+
+          <h3 class="card-title-dark">Samyang Rolls</h3>
+          <p class="card-desc-dark">
+            3 ketul gulungan Samyang + sos pencicah. 1 set menggunakan 1 perisa pilihan sahaja (bukan campur).
+          </p>
+
+          <div class="btn-grid-3">
+            <button type="button" onclick="addItem('Samyang Rolls (Original)', 5.50)" class="btn-light-flavour">
+              + Original
+            </button>
+            <button type="button" onclick="addItem('Samyang Rolls (Carbonara)', 5.50)" class="btn-light-flavour">
+              + Carbonara
+            </button>
+            <button type="button" onclick="addItem('Samyang Rolls (Cheese)', 5.50)" class="btn-light-flavour">
+              + Quattro Cheese
+            </button>
+          </div>
+        </article>
+
+        <!-- KAD 3: AIR LONGCHAN SEJUK + RAK 5 PERISA BERGAMBAR (RM 3.00) -->
+        <article class="card-light">
+          <div class="card-top-row">
+            <span class="badge-cream">Rak Air Longchan Sejuk</span>
+            <span class="price-tag-dark">RM 3.00</span>
+          </div>
+
+          <h3 class="card-title-dark">Air Longchan Sejuk (5 Perisa)</h3>
+          <p class="card-desc-dark">
+            Pilih perisa di rak bawah. <strong>Servis buka penutup botol percuma di depan pintu.</strong>
+          </p>
+
+          <!-- Rak 5 Botol Bergambar (TUKAR SRC SETIAP PERISA DI BAWAH) -->
+          <div class="bottle-rack">
+
+            <!-- 1. Oren -->
+            <button type="button" onclick="addItem('Air Longchan (Oren)', 3.00)" class="bottle-slot">
+              <div class="bottle-pic-box">
+                <img src="img/oren.jpg" alt="Air Longchan Oren" class="bottle-photo" />
+              </div>
+              <span class="bottle-name">Oren</span>
+              <span class="bottle-add">+ Tambah</span>
+            </button>
+
+            <!-- 2. Anggur -->
+            <button type="button" onclick="addItem('Air Longchan (Anggur)', 3.00)" class="bottle-slot">
+              <div class="bottle-pic-box">
+                <img src="img/anggur.jpg" alt="Air Longchan Anggur" class="bottle-photo" />
+              </div>
+              <span class="bottle-name">Anggur</span>
+              <span class="bottle-add">+ Tambah</span>
+            </button>
+
+            <!-- 3. Sarsi -->
+            <button type="button" onclick="addItem('Air Longchan (Sarsi)', 3.00)" class="bottle-slot">
+              <div class="bottle-pic-box">
+                <img src="img/sarsi.jpg" alt="Air Longchan Sarsi" class="bottle-photo" />
+              </div>
+              <span class="bottle-name">Sarsi</span>
+              <span class="bottle-add">+ Tambah</span>
+            </button>
+
+            <!-- 4. Buah-buahan -->
+            <button type="button" onclick="addItem('Air Longchan (Buah-buahan)', 3.00)" class="bottle-slot bottle-slot-half">
+              <div class="bottle-pic-box">
+                <img src="img/buah.jpg" alt="Air Longchan Buah-buahan" class="bottle-photo" />
+              </div>
+              <span class="bottle-name">Buah-buahan</span>
+              <span class="bottle-add">+ Tambah</span>
+            </button>
+
+            <!-- 5. Ais Krim Soda -->
+            <button type="button" onclick="addItem('Air Longchan (Ais Krim Soda)', 3.00)" class="bottle-slot bottle-slot-half">
+              <div class="bottle-pic-box">
+                <img src="img/aiskrim.jpg" alt="Air Longchan Ais Krim Soda" class="bottle-photo" />
+              </div>
+              <span class="bottle-name">Ais Krim Soda</span>
+              <span class="bottle-add">+ Tambah</span>
+            </button>
+
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TIP BUKA PENUTUP BOTOL & KADAR COD UITM LENDU -->
+    <section id="cod" class="cod-strip">
+
+      <!-- KAD 1: TIP BUKA PENUTUP BOTOL -->
+      <div class="tip-editorial-card">
+        <div class="spoon-icon-box">
+          <svg viewBox="0 0 80 80" class="spoon-svg">
+            <path d="M24 30 H34 V40 L37 46 V64 H21 V46 L24 40 Z" fill="none" stroke="#1E1916" stroke-width="1.8" stroke-linejoin="round"/>
+            <rect x="22" y="25" width="14" height="5" rx="1.5" fill="#A3161B" stroke="#1E1916" stroke-width="1.5"/>
+            <line x1="25" y1="20" x2="23" y2="16" stroke="#A3161B" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="29" y1="19" x2="29" y2="14" stroke="#A3161B" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="33" y1="20" x2="35" y2="16" stroke="#A3161B" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M35 28 Q42 29 48 26 L66 19" fill="none" stroke="#1E1916" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="23" cy="48" r="4.5" fill="#FAF6F0" stroke="#1E1916" stroke-width="1.6"/>
+          </svg>
+        </div>
+
+        <div class="tip-editorial-content">
+          <span class="info-kicker">TIP BUKA PENUTUP BOTOL</span>
+          <h3 class="tip-editorial-title">Guna bahagian belakang sudu besi.</h3>
+          <p class="tip-editorial-desc">
+            Selitkan lengkung belakang sudu besi di bawah gigi penutup botol dan tuil ke bawah.
+          </p>
+        </div>
+      </div>
+
+      <!-- KAD 2: PENGHANTARAN SEKITAR KAMPUS / KADAR COD UITM LENDU -->
+      <div class="cod-editorial-card">
+        <span class="info-kicker">PENGHANTARAN SEKITAR KAMPUS</span>
+        <h3 class="cod-editorial-title">Kadar COD UiTM Lendu</h3>
+
+        <div class="cod-editorial-list">
+          <div class="cod-editorial-row">
+            <div>
+              <p class="cod-place">Tun Merah &amp; Jebat</p>
+            </div>
+            <span class="cod-price">RM 0.50</span>
+          </div>
+
+          <div class="cod-editorial-row no-border">
+            <div>
+              <p class="cod-place">Kolej Lain (UiTM Lendu)</p>
+              <p class="cod-subtext">Penghantaran terus ke blok/foyer kolej</p>
+            </div>
+            <span class="cod-price">RM 1.00</span>
+          </div>
+        </div>
+
+        <div class="cod-editorial-footer">
+          <span class="cod-payment-note">Pembayaran QR atau Tunai semasa COD</span>
+          <button type="button" onclick="toggleDrawer()" class="btn-semak-beg">
+            Semak Beg Pesanan &rarr;
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p class="footer-brand">ROLLS &amp; SIP<span class="dot">.</span></p>
+      <p class="footer-sub">Hot &amp; Cold • UiTM Lendu • Order via WhatsApp</p>
+    </footer>
+
+  </div>
+
+  <!-- BAR WHATSAPP MELEKAT DI BAWAH -->
+  <div class="sticky-wa-bar">
+    <div class="sticky-inner">
+      <button type="button" onclick="toggleDrawer()" class="btn-sticky-wa">
+        <div class="sticky-left">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>Order WhatsApp (<span id="stickyCount">0</span>)</span>
+        </div>
+        <span id="stickyTotal" class="sticky-total">RM 0.00</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- DRAWER CHECKOUT WHATSAPP -->
+  <div id="orderDrawer" class="drawer-overlay hidden">
+    <div class="drawer-backdrop" onclick="toggleDrawer()"></div>
+
+    <div class="drawer-sheet">
+      <div class="drawer-header">
+        <div>
+          <span class="wa-tag">Hantar ke WhatsApp</span>
+          <h3 class="drawer-title">Senarai Tempahan</h3>
+        </div>
+        <button type="button" onclick="toggleDrawer()" class="btn-close-drawer">Tutup</button>
+      </div>
+
+      <div id="cartItems" class="cart-list">
+        <p class="empty-cart-msg">Belum ada item dipilih.</p>
+      </div>
+
+     <div class="form-group">
+        <label class="form-label">Lokasi Penghantaran (COD)</label>
+        <select id="codLocation" onchange="handleCodChange()" class="form-select">
+          <option value="0.50">Tun Merah &amp; Jebat (+RM 0.50)</option>
+          <option value="1.00">Kolej Lain di UiTM Lendu (+RM 1.00)</option>
+          <option value="0.00">Ambil Sendiri / Pickup (RM 0.00)</option>
+        </select>
+      </div>
+
+      <!-- SLOT TAMBAHAN BILA PILIH KOLEJ LAIN -->
+      <div id="otherCollegeGroup" class="form-group hidden">
+        <label class="form-label">Kolej Lain: Nyatakan Kolej</label>
+        <input id="otherCollegeInput" type="text" placeholder="Contoh: Kolej Tun Teja / Tun Fatimah / Blok &amp; No. Bilik" class="form-input" />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Perisa Air Combo &amp; Servis Buka Penutup</label>
+        <input id="orderNotes" type="text" placeholder="Contoh: Combo air Sarsi, buka penutup di Jebat" class="form-input" />
+      </div>
+
+      <div class="total-row">
+        <span>Jumlah Bayaran</span>
+        <span id="grandTotal" class="grand-total-text">RM 0.00</span>
+      </div>
+
+      <button type="button" onclick="sendWhatsApp()" class="btn-send-wa">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span>Hantar Order ke WhatsApp</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

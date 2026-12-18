@@ -1,0 +1,910 @@
+/* =========================================================
+   ROLLS & SIP. — STYLE.CSS (IMG PHOTO READY + DREAMWEAVER SAFE)
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #EFE8DD;
+  color: #1E1916;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================================
+   BEKAS SAIZ TELEFON (430px)
+   ========================================================= */
+.mobile-container {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: #FAF6F0;
+  border-left: 1px solid #DCD2C4;
+  border-right: 1px solid #DCD2C4;
+  padding-bottom: 76px;
+}
+
+/* =========================================================
+   TOP HEADER
+   ========================================================= */
+.top-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background-color: #FAF6F0;
+  border-bottom: 1px solid #DCD2C4;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-logo {
+  font-family: 'Instrument Serif', serif;
+  font-size: 22px;
+  color: #1E1916;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.dot {
+  color: #A3161B;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: #57504B;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #A3161B;
+}
+
+.btn-wa-header {
+  background-color: #128C4A;
+  color: #FFFFFF;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.btn-wa-header:hover {
+  background-color: #0E703B;
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+.hero-section {
+  padding: 16px;
+  border-bottom: 1px solid #DCD2C4;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #57504B;
+  margin-bottom: 6px;
+}
+
+.badge-tag {
+  background-color: #A3161B;
+  color: #FAF6F0;
+  padding: 2px 7px;
+  border-radius: 3px;
+}
+
+.hero-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 34px;
+  line-height: 1.05;
+  font-weight: 400;
+  color: #1E1916;
+  letter-spacing: -0.02em;
+}
+
+.italic-red {
+  font-style: italic;
+  color: #A3161B;
+}
+
+.hero-desc {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #57504B;
+}
+
+.text-crimson {
+  color: #A3161B;
+}
+
+.hero-visual-box {
+  margin-top: 12px;
+  background-color: #F3ECE1;
+  border: 1px solid #DCD2C4;
+  border-radius: 12px;
+  padding: 24px 10px 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.caption-top-left,
+.caption-top-right {
+  position: absolute;
+  top: 7px;
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7D746D;
+}
+
+.caption-top-left {
+  left: 10px;
+}
+
+.caption-top-right {
+  right: 10px;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  background-color: #E6DDD0;
+}
+
+.wa-callout-bar {
+  margin-top: 12px;
+  background-color: #EBF7F0;
+  border: 1px solid #B5DFC6;
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wa-callout-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #0E5E32;
+}
+
+.wa-callout-sub {
+  font-size: 10px;
+  color: #266E46;
+}
+
+.btn-wa-small {
+  background-color: #128C4A;
+  color: #FFFFFF;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   MENU UTAMA — PILIHAN PENUH
+   ========================================================= */
+.menu-section {
+  padding: 16px;
+  border-bottom: 1px solid #DCD2C4;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.section-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #A3161B;
+  display: block;
+}
+
+.section-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: #1E1916;
+  line-height: 1.1;
+}
+
+.section-note {
+  font-size: 11px;
+  color: #57504B;
+}
+
+.menu-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Kad Combo (Merah Crimson) */
+.card-combo {
+  background-color: #A3161B;
+  color: #FAF6F0;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 4px 12px rgba(163, 22, 27, 0.2);
+}
+
+.card-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.badge-white {
+  background-color: #FAF6F0;
+  color: #A3161B;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.price-tag-white {
+  font-family: 'Instrument Serif', serif;
+  font-size: 24px;
+  color: #FAF6F0;
+}
+
+.pic-box-combo {
+  margin-top: 10px;
+  height: 135px;
+  background-color: #851115;
+  border: 1px solid rgba(250, 246, 240, 0.25);
+  border-radius: 8px;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.menu-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.card-title-white {
+  font-family: 'Instrument Serif', serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.card-desc-white {
+  font-size: 11px;
+  color: #F4E6E6;
+  line-height: 1.45;
+  margin-top: 3px;
+}
+
+.btn-grid-3 {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.btn-grid-3 button {
+  width: 32%;
+}
+
+.btn-combo-flavour {
+  background-color: #FAF6F0;
+  color: #A3161B;
+  border: none;
+  padding: 7px 4px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-combo-flavour:hover {
+  background-color: #FFFFFF;
+}
+
+/* Kad Biasa (Putih / Krim) */
+.card-light {
+  background-color: #FFFFFF;
+  border: 1px solid #DCD2C4;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.badge-cream {
+  background-color: #F3ECE1;
+  color: #57504B;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.price-tag-dark {
+  font-family: 'Instrument Serif', serif;
+  font-size: 24px;
+  color: #A3161B;
+}
+
+.pic-box-light {
+  margin-top: 10px;
+  height: 135px;
+  background-color: #FAF6F0;
+  border: 1px solid #E5DDD0;
+  border-radius: 8px;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.card-title-dark {
+  font-family: 'Instrument Serif', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #1E1916;
+  margin-top: 10px;
+}
+
+.card-desc-dark {
+  font-size: 11px;
+  color: #57504B;
+  line-height: 1.45;
+  margin-top: 3px;
+}
+
+.btn-light-flavour {
+  background-color: #F3ECE1;
+  color: #1E1916;
+  border: 1px solid #D5CBC0;
+  padding: 7px 4px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-light-flavour:hover {
+  background-color: #1E1916;
+  color: #FAF6F0;
+  border-color: #1E1916;
+}
+
+/* =========================================================
+   RAK 5 BOTOL AIR LONGCHAN BERGAMBAR (DALAM KAD 3)
+   ========================================================= */
+.bottle-rack {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 7px;
+}
+
+.bottle-slot {
+  width: 31.5%;
+  background-color: #FAF6F0;
+  border: 1px solid #E2D8CA;
+  border-radius: 10px;
+  padding: 7px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+.bottle-slot:hover {
+  border-color: #A3161B;
+  background-color: #F3ECE1;
+}
+
+.bottle-slot-half {
+  width: 48.8%;
+}
+
+.bottle-pic-box {
+  width: 100%;
+  height: 82px;
+  background-color: #FFFFFF;
+  border: 1px solid #EAE2D6;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottle-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bottle-name {
+  margin-top: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1E1916;
+}
+
+.bottle-add {
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #128C4A;
+}
+
+/* =========================================================
+   TIP BUKA PENUTUP BOTOL & KADAR COD UITM LENDU
+   ========================================================= */
+.cod-strip {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-bottom: 1px solid #DCD2C4;
+}
+
+.tip-editorial-card {
+  background-color: #F3ECE1;
+  border: 1px solid #DCD2C4;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.spoon-icon-box {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  background-color: #FAF6F0;
+  border: 1px solid #E5DDD0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spoon-svg {
+  width: 58px;
+  height: 58px;
+  display: block;
+}
+
+.tip-editorial-content {
+  flex: 1;
+}
+
+.info-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #A3161B;
+  display: block;
+}
+
+.tip-editorial-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.12;
+  color: #1E1916;
+  margin-top: 6px;
+}
+
+.tip-editorial-desc {
+  font-size: 12px;
+  line-height: 1.55;
+  color: #57504B;
+  margin-top: 8px;
+}
+
+.tip-editorial-desc strong {
+  color: #1E1916;
+  font-weight: 700;
+}
+
+.cod-editorial-card {
+  background-color: #F3ECE1;
+  border: 1px solid #DCD2C4;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.cod-editorial-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #1E1916;
+  margin-top: 6px;
+}
+
+.cod-editorial-list {
+  margin-top: 14px;
+}
+
+.cod-editorial-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #E2D8CA;
+}
+
+.cod-editorial-row.no-border {
+  border-bottom: none;
+}
+
+.cod-place {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1E1916;
+}
+
+.cod-subtext {
+  font-size: 11px;
+  color: #57504B;
+  margin-top: 2px;
+}
+
+.cod-price {
+  font-family: monospace, 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #A3161B;
+  white-space: nowrap;
+}
+
+.cod-editorial-footer {
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #E2D8CA;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cod-payment-note {
+  font-size: 11px;
+  color: #57504B;
+}
+
+.btn-semak-beg {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #A3161B;
+  cursor: pointer;
+}
+
+.btn-semak-beg:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.site-footer {
+  padding: 18px 16px 24px;
+  text-align: center;
+}
+
+.footer-brand {
+  font-family: 'Instrument Serif', serif;
+  font-size: 18px;
+  color: #1E1916;
+}
+
+.footer-sub {
+  font-size: 11px;
+  color: #57504B;
+  margin-top: 2px;
+}
+
+/* =========================================================
+   STICKY BAR WHATSAPP & DRAWER
+   ========================================================= */
+.sticky-wa-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  pointer-events: none;
+}
+
+.sticky-inner {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  background-color: #FAF6F0;
+  border-top: 1px solid #DCD2C4;
+  border-left: 1px solid #DCD2C4;
+  border-right: 1px solid #DCD2C4;
+  padding: 10px 14px;
+  pointer-events: auto;
+}
+
+.btn-sticky-wa {
+  width: 100%;
+  background-color: #128C4A;
+  color: #FFFFFF;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(18, 140, 74, 0.25);
+}
+
+.btn-sticky-wa:hover {
+  background-color: #0E703B;
+}
+
+.sticky-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sticky-total {
+  background-color: rgba(0, 0, 0, 0.16);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* Drawer Modal */
+.drawer-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.drawer-overlay.hidden {
+  display: none;
+}
+
+.drawer-backdrop {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(20, 18, 16, 0.55);
+}
+
+.drawer-sheet {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  background-color: #FAF6F0;
+  border-top: 1px solid #DCD2C4;
+  border-radius: 20px 20px 0 0;
+  padding: 18px;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #DCD2C4;
+}
+
+.wa-tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #128C4A;
+  display: block;
+}
+
+.drawer-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #1E1916;
+}
+
+.btn-close-drawer {
+  background-color: #F3ECE1;
+  border: 1px solid #DCD2C4;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart-list {
+  padding: 12px 0;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.empty-cart-msg {
+  text-align: center;
+  font-size: 12px;
+  color: #57504B;
+  padding: 14px 0;
+}
+
+.cart-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #FFFFFF;
+  border: 1px solid #E5DDD0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+.cart-item-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1E1916;
+}
+
+.cart-item-price {
+  font-size: 11px;
+  color: #57504B;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-qty {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  border: 1px solid #D5CBC0;
+  background-color: #FAF6F0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.form-group {
+  margin-top: 10px;
+}
+
+.form-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #57504B;
+  margin-bottom: 4px;
+}
+
+.form-select,
+.form-input {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #D5CBC0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: #1E1916;
+  font-family: inherit;
+}
+
+.total-row {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #DCD2C4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.grand-total-text {
+  font-family: 'Instrument Serif', serif;
+  font-size: 24px;
+  color: #A3161B;
+}
+
+.btn-send-wa {
+  margin-top: 12px;
+  width: 100%;
+  background-color: #128C4A;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.btn-send-wa:hover {
+  background-color: #0E703B;
+}
+
+.form-group.hidden {
+  display: none;
+}
